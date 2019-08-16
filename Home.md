@@ -1,15 +1,15 @@
-program = worlds hardest game?
+Program = worlds hardest game?.
 
-how to win?
-Complete the levels under a curtain a times to get a score. 
+How to win?.
+Complete the levels as fast as you can with a timer running.
 
-how to play?
+How to play?.
 use arrow keys to move and dodge moving objects when collided with restart you at the beginning
 
-types of code need?
+Types of code needed?.
 ColorRect for the moving blocks.
 A collusion detector for when the player touches the moving object.
-key pressed function for player movement.
+key pressed functions for player movement.
 loop array for the moving objects.
 Main loop to hold everything together.
- 
+A level collusion system that stops the player when touching the border. 
