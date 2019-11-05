@@ -1,7 +1,7 @@
 Program = worlds hardest game?.
 
 How to win?.
-Complete the levels as fast as you can with a timer running.
+Complete the level by reaching the bottom to get a score while dodging enemy's.
 
 How to play?.
 use arrow keys to move and dodge moving objects when collided with restart you at the beginning
